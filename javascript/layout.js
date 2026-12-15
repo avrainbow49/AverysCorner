@@ -29,7 +29,7 @@ function headerHTML() {
       <header>
 
         <div class="header-content">
-	        <div class="header-title">Welcome to Avery the fluffy's website</div>
+	        <div class="header-title">Avery the fluffy's</div>
         </div>
       </header>
 
