@@ -31,6 +31,10 @@ function headerHTML() {
         <div class="header-content">
 	        <div class="header-title">Avery the fluffy's</div>
         </div>
+
+        <div class=under_construction>
+          <img src="/images/ArArea51Shadowlands5031Under-Construction.gif"
+        </div>
       </header>
 
 	  

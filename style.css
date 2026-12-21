@@ -5,9 +5,9 @@
 /* Variables are used like this: var(--text-color) */
 :root {
   /* Background Colors: */
-  --background-color: #eeeeee;
-  --content-background-color: #ffffff;
-  --sidebar-background-color: #ffffff;
+  --background-color: #7e8b53;
+  --content-background-color: #b5baa8;
+  --sidebar-background-color: #b5baa8;
 
   /* Text Colors: */
   --text-color: #000000;
@@ -127,6 +127,11 @@ header {
 .header-image img {
   width: 100%;
   height: auto;
+}
+
+.under_construction {
+  display: flex;
+  justify-content: center;
 }
 
 /* -------------------------------------------------------- */
