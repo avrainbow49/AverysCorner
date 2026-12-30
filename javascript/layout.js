@@ -33,7 +33,7 @@ function headerHTML() {
         </div>
 
         <div class=under_construction>
-          <img src="images/ArArea51Shadowlands5031Under-Construction.gif"
+          <img src="${nesting}images/ArArea51Shadowlands5031Under-Construction.gif"
         </div>
       </header>
 
