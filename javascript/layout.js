@@ -15,6 +15,8 @@ function loadLayoutByPetraPixel() {
 
 const nesting = getNesting();
 
+const BASE_PATH = "/AverysCorner/";
+
 
 function headerHTML() {
   // ${nesting} outputs "./" or "../" depending on current page depth.
@@ -51,23 +53,23 @@ function headerHTML() {
           <!-- NAVIGATION -->
           <div class="sidebar-title">Section Title</div>
 	        <nav>
-	          <ul>
-	            <li><a href="/">Home</a></li>
-	            <li><a href="${nesting}html/about_me.html">About me</a></li>
-	            <li>
+            <ul>
+              <li><a href="${BASE_PATH}">Home</a></li>
+              <li><a href="${BASE_PATH}html/about_me.html">About me</a></li>
+              <li>
                 <details>
                   <summary>Interests</summary>
                   <ul>
-                    <li><a href="html/media_interests.html">Media</a></li>
-                    <li><a href="html/topic_interests.html">Topics/Hobbies</a></li>
-                    <li><a href="html/creators_interests.html">Creators</a></li>
-                    <li><a href="html/topic_interests.html">Books</a></li>
+                    <li><a href="${BASE_PATH}html/media_interests.html">Media</a></li>
+                    <li><a href="${BASE_PATH}html/topic_interests.html">Topics/Hobbies</a></li>
+                    <li><a href="${BASE_PATH}html/creators_interests.html">Creators</a></li>
+                    <li><a href="${BASE_PATH}html/topic_interests.html">Books</a></li>
                   </ul>
                 </details>
               </li>
-	            <li><a href="/page3">Page 3</a></li>
-	          </ul>
-	        </nav>
+              <li><a href="${BASE_PATH}page3">Page 3</a></li>
+            </ul>
+          </nav>
         </div>
         
         <div class="sidebar-section">
