@@ -13,9 +13,16 @@ function loadLayoutByPetraPixel() {
   giveActiveClassToCurrentPage();
 }
 
-const nesting = getNesting();
 
-const BASE_PATH = "/AverysCorner/";
+
+const REPO_NAME = "AverysCorner";
+
+function getBasePath() {
+  const isGitHubPages = window.location.hostname.endsWith("github.io");
+  return isGitHubPages ? `/${REPO_NAME}/` : "/";
+}
+
+const BASE_PATH = getBasePath();
 
 
 function headerHTML() {
@@ -36,7 +43,7 @@ function headerHTML() {
         </div>
 
         <div class=under_construction>
-          <img src="images/ArArea51Shadowlands5031Under-Construction.gif">
+          <img src="${BASE_PATH}images/ArArea51Shadowlands5031Under-Construction.gif">
         </div>
       </header>
 
@@ -227,8 +234,3 @@ function giveActiveClassToCurrentPage() {
   });
 }
 
-function getNesting() {
-  const numberOfSlashes = window.location.pathname.split("/").length - 1;
-  if (numberOfSlashes == 1) return "./";
-  return "../".repeat(numberOfSlashes - 1);
-}
