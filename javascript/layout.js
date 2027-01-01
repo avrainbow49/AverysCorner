@@ -52,7 +52,7 @@ function headerHTML() {
 	        <nav>
 	          <ul>
 	            <li><a href="/">Home</a></li>
-	            <li><a href="html/about_me.html">About me</a></li>
+	            <li><a href="/html/about_me.html">About me</a></li>
 	            <li>
                 <details>
                   <summary>Interests</summary>
